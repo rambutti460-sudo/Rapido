@@ -1,0 +1,15 @@
+.rapido{
+    width: 100px;
+    height: 70px;
+}
+
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Box{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
